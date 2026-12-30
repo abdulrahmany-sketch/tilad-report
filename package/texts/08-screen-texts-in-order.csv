@@ -1,0 +1,648 @@
+﻿المكان في الصفحة,نوع العنصر,id,النص,وصف القارئ الصوتي,نص الحقل الإرشادي,English
+escapeBanner > escapeTitle,h2,escapeTitle,أنت فاتح الرابط من جوه واتساب,,,You opened this link inside WhatsApp
+escapeBanner,p,,عشان تقدر تضيف «تِلاد» لشاشتك الرئيسية وتفتحه زي تطبيق، افتحه في المتصفح الأول.,,,"To add Tilad to your home screen and open it like an app, open it in your browser first."
+escapeBanner,button,,افتح في المتصفح,,,Open in browser
+escapeBanner,small,,لو ما فتحتش لوحدها، اضغط الزرار ده.,,,"If it didn't open by itself, tap this button."
+drawerToggle,button,drawerToggle,,فتح القائمة: الأذكار والإعدادات وحجم الخط,,"Open menu: adhkar, settings and text size"
+drawerToggle,span,,القائمة,,,Menu
+hijriDate,p,hijriDate,الأربعاء، ٢١ رجب ١٤٤٨ هـ,,,
+homeToggle,button,homeToggle,,الرجوع للشاشة الرئيسية,,Back to home
+homeView,div,homeView,,الشاشة الرئيسية,,Home screen
+homeView,button,,English,English,,
+homeView,h1,,تِلاد,,,Tilad
+homeView > nameInfoBtn,button,nameInfoBtn,,معنى اسم تِلاد,,What the name Tilad means
+homeView > nameInfoBtn,span,,؟,,,?
+homeView > homeHijri,p,homeHijri,الأربعاء، ٢١ رجب ١٤٤٨ هـ,,,
+homeView > homeMushafBtn,button,homeMushafBtn,,المصحف: فهرس السور ومتابعة القراءة,,Quran: surah index and continue reading
+homeView > homeMushafBtn,span,,المصحف,,,Quran
+homeView > homeMushafBtn,span,,‹,,,
+homeView > homeAdhkarBtn,button,homeAdhkarBtn,,الأذكار: فضل الذكر وأذكار الصباح والمساء والنوم والاستيقاظ وبعد الصلاة واليوم والليلة,,"Adhkar: virtues, morning and evening, sleep, waking, after prayer, day and night"
+homeView > homeAdhkarBtn,span,,الأذكار,,,Adhkar
+homeView > homeAdhkarBtn,span,,‹,,,
+homeView > homePrayerBtn,button,homePrayerBtn,,مواقيت الصلاة: مواقيت اليوم حسب موقعك,,Prayer times: today's times for your location
+homeView > homePrayerBtn,span,,مواقيت الصلاة,,,Prayer times
+homeView > homePrayerBtn,span,,‹,,,
+homeView > homeInstallBtn,span,,ثبّت التطبيق على جهازك,,,Install the app on your device
+pagerMetaWrap > pagerSection,span,pagerSection,التحصينات القرآنية,,,Quranic protection
+pagerMetaWrap > pagerPos,span,pagerPos,الذكر ١ من ١٦,,,
+pagerMetaWrap > pagerOverall,span,pagerOverall,المجموع: ٠ من ٤٩ تمّت,,,
+pagerMetaWrap > overallWrap,div,overallWrap,,تقدم القراءة في الأذكار كلها,,Reading progress across all adhkar
+daynightDuaBar > daynightDuaBackBtn,button,daynightDuaBackBtn,→ رجوع,رجوع,,← Back
+quran,h2,,تحصينات قرآنية,,,Quranic protection
+quran,p,,أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ,,,
+quran,div,,أتممتَ التحصينات القرآنية 🌿 تقبّل الله منك، وانتقل الآن إلى التحصينات النبوية.,,,
+quran,button,,الانتقال إلى التحصينات النبوية,,,Go to the Prophetic protection
+quran,span,,←,,,
+nabawi,h2,,تحصينات نبوية,,,Prophetic protection
+nabawi,div,,أتممتَ التحصينات النبوية 🌿 تقبّل الله منك، وحفظك في يومك وليلتك.,,,
+nabawi,button,,الرجوع إلى التحصينات القرآنية,,,Back to the Quranic protection
+nabawi,span,,→,,,
+sleep,h2,,أذكار النوم,,,Before sleep
+sleep,div,,أتممتَ أذكار النوم 🌿 تقبّل الله منك.,,,
+wake,h2,,أذكار الاستيقاظ,,,On waking up
+wake,div,,أتممتَ أذكار الاستيقاظ 🌿 تقبّل الله منك.,,,
+afterprayer,h2,,أذكار بعد الصلاة,,,After prayer
+afterprayer,div,,أتممتَ أذكار بعد الصلاة 🌿 تقبّل الله منك.,,,
+daynight,h2,,أذكار اليوم والليلة,,,Day and night
+daynight,div,,أتممتَ أذكار اليوم والليلة 🌿 تقبّل الله منك.,,,
+completion > completionTitle,h2,completionTitle,وصلت لآخر ذكر.. تقبل الله,,,You reached the last dhikr. May Allah accept it.
+completion > completionBackBtn,button,completionBackBtn,رجوع للأذكار,,,Back to adhkar
+prevBtn,button,prevBtn,→ السابق,,,← Previous
+nextBtn,button,nextBtn,التالي ←,,,Next →
+mushafView,div,mushafView,,المصحف,,Quran
+mushafView > mushafTitle,div,mushafTitle,المصحف,,,Quran
+mushafView,div,,,أدوات قراءة المصحف,,Quran reading tools
+mushafView > mushafBookmarkBtn,button,mushafBookmarkBtn,,علاماتك المرجعية: حفظ مكانك أو الرجوع لعلامة,,Your bookmarks: save your place or return to one
+mushafView > mushafSearchBtn,button,mushafSearchBtn,,بحث في المصحف بالسورة أو الكلمة,,Search the Quran by surah or word
+mushafView > mushafMenuBtn,button,mushafMenuBtn,,فتح القائمة,,Open menu
+mushafView > mushafBarTitle,b,mushafBarTitle,المصحف,,,Quran
+mushafView,small,,·,,,
+mushafView > mushafWirdStatus,span,mushafWirdStatus,الورد ٠ من ٢٠ آية,,,
+mushafView > mushafIndexBtn,button,mushafIndexBtn,,الرجوع لفهرس السور,,Back to surah index
+mushafView > mushafScroll > mushafLoading,h3,,بنجهّز المصحف,,,Preparing the Quran
+mushafView > mushafScroll > mushafLoading,p,,أول مرة بس بننزّل نَص المصحف بالرسم العثماني من مصدره الموثق، وبعدها هيفتح عندك على طول حتى من غير نت.,,,"The first time only, we load the Uthmani text from its documented source. After that it opens right away, even offline."
+mushafView > mushafScroll > mushafError,p,,محتاجين اتصال بالإنترنت أول مرة بس عشان ننزّل نَص المصحف على جهازك، وبعدها هيشتغل من غير نت.,,,An internet connection is needed once to save the Quran text on your device. After that it works offline.
+mushafView > mushafScroll > mushafError,button,mushafRetryBtn,حاول تاني,,,Try again
+mushafView > mushafScroll > mushafIndex,input,surahSearch,,ابحث عن أي سورة بالاسم أو الرقم أو الآية,ابحث عن أي سورة بالاسم أو الرقم أو الآية,"Search for a surah by name, number or ayah"
+mushafView > mushafScroll > mushafIndex,p,surahEmpty,ما لقيناش سورة أو آية بالبحث ده. جرّب كلمة تانية أو اسم سورة أو رقمها.,,,"No surah or ayah found. Try another word, or a surah name or number."
+mushafView > mushafScroll > mushafIndex,b,,متابعة القراءة,,,Continue reading
+mushafView > mushafScroll > mushafIndex,span,,‹,,,
+mushafView > mushafScroll > mushafIndex,h3,,الورد اليومي,,,Daily portion
+mushafView > mushafScroll > mushafIndex,span,wirdState,قرأت ٠ من ٢٠ آية,,,
+mushafView > mushafScroll > mushafIndex,span,wirdPanelChev,‹,,,
+mushafView > mushafScroll > mushafIndex,div,wirdBarWrap,,تقدم الورد اليومي,,Daily portion progress
+mushafView > mushafScroll > mushafIndex,div,wirdGoalRow,,مقدار الورد اليومي,,Daily portion amount
+mushafView > mushafScroll > mushafIndex,span,,وردك كل يوم:,,,Your daily portion:
+mushafView > mushafScroll > mushafIndex,button,,٥ آيات,,,
+mushafView > mushafScroll > mushafIndex,button,,١٠,,,
+mushafView > mushafScroll > mushafIndex,button,,٢٠,,,
+mushafView > mushafScroll > mushafIndex,button,,٥٠ آية,,,
+mushafView > mushafScroll > mushafIndex,button,wirdCustomOpenBtn,,حدّد وردك بنفسك: بالآيات أو الأوجه أو الأرباع أو الأحزاب أو الأجزاء,,"Set your own portion: by ayahs, pages, quarters, hizbs or juz"
+mushafView > mushafScroll > mushafIndex,b,,حدّد وردك بنفسك,,,Set your own portion
+mushafView > mushafScroll > mushafIndex,small,wirdCustomSub,بالآيات أو الأوجه أو الأرباع أو الأحزاب أو الأجزاء، حسب مقدرتك,,,"By ayahs, pages, quarters, hizbs or juz, whatever suits you"
+mushafView > mushafScroll > mushafIndex,span,,‹,,,
+mushafView > mushafScroll > mushafFihris,button,fihrisBackBtn,→ رجوع,رجوع للمصحف,,← Back
+mushafView > mushafScroll > mushafFihris,div,,,ترتيب الفهرس,,Index order
+mushafView > mushafScroll > mushafFihris,button,fihrisTabSurah,بالسور,,,By surah
+mushafView > mushafScroll > mushafFihris,button,fihrisTabJuz,بالأجزاء,,,By juz
+mushafView > mushafScroll > surahIndexToggle,button,surahIndexToggle,,الفهرس: بالسور وبالأجزاء,,Index: by surah and by juz
+mushafView > mushafScroll > surahIndexToggle,b,,الفهرس,,,Index
+mushafView > mushafScroll > surahIndexToggle,small,surahIndexToggleSub,بالسور وبالأجزاء — اضغط لعرضه,,,By surah and by juz. Tap to open
+mushafView > mushafScroll > surahIndexToggle,span,,‹,,,
+mushafView > mushafScroll > huffazBtn,button,huffazBtn,,مراجعة الحُفّاظ: برامج ختمة مراجعة لحُفّاظ كتاب الله,,Hifz review: revision plans for those who memorized the Quran
+mushafView > mushafScroll > huffazBtn,b,,مراجعة الحُفّاظ,,,Hifz review
+mushafView > mushafScroll > huffazBtn,small,huffazEntrySub,برامج ختمة مراجعة لحُفّاظ كتاب الله,,,Revision plans for those who memorized the Quran
+mushafView > mushafScroll > huffazBtn,span,huffazEntryBar,,تقدم مراجعة الحُفّاظ,,Hifz review progress
+mushafView > mushafScroll > huffazBtn,span,,‹,,,
+mushafView > mushafScroll > fadlQuranBtn,button,fadlQuranBtn,,فضل قراءة القرآن,,Virtue of reciting the Quran
+mushafView > mushafScroll > fadlQuranBtn,b,,فضل قراءة القرآن,,,Virtue of reciting the Quran
+mushafView > mushafScroll > fadlQuranBtn,span,,‹,,,
+mushafView > mushafScroll > mushafWirdSetup,button,wirdSetupBackBtn,→ رجوع,رجوع لفهرس المصحف,,← Back
+mushafView > mushafScroll > mushafWirdSetup,b,wirdSetupCurrent,وردك الحالي: ٢٠ آية كل يوم,,,
+mushafView > mushafScroll > mushafWirdSetup,h3,,يبدأ وردك منين؟,,,Where does your portion start?
+mushafView > mushafScroll > mushafWirdSetup,div,,,بداية الورد اليومي,,Start of the daily portion
+mushafView > mushafScroll > mushafWirdSetup,button,wirdStartCurrentBtn,من مكان ما وقفت,,,Where I stopped
+mushafView > mushafScroll > mushafWirdSetup,button,wirdStartPickBtn,من سورة أختارها,,,From a surah I choose
+mushafView > mushafScroll > mushafWirdSetup,small,,من أولها أو من أي آية فيها,,,From its beginning or any ayah in it
+mushafView > mushafScroll > mushafWirdSetup,label,,السورة,,,Surah
+mushafView > mushafScroll > mushafWirdSetup,small,,يبدأ الورد من السورة دي,,,The portion starts from this surah
+mushafView > mushafScroll > mushafWirdSetup,select,wirdStartSurah,,سورة بداية الورد اليومي,,Starting surah of the daily portion
+mushafView > mushafScroll > mushafWirdSetup,label,,الآية,,,Ayah
+mushafView > mushafScroll > mushafWirdSetup,small,,الآية ١ يعني بداية السورة,,,Ayah 1 is the beginning of the surah
+mushafView > mushafScroll > mushafWirdSetup,select,wirdStartAyah,,آية بداية الورد اليومي,,Starting ayah of the daily portion
+mushafView > mushafScroll > mushafWirdSetup,h3,,ووردك قد إيه كل يوم؟,,,And how much every day?
+mushafView > mushafScroll > mushafWirdSetup,div,,,اختيارات جاهزة لمقدار الورد اليومي,,Ready-made daily amounts
+mushafView > mushafScroll > mushafWirdSetup,button,,٥ آيات,,,
+mushafView > mushafScroll > mushafWirdSetup,button,,١٠ آيات,,,
+mushafView > mushafScroll > mushafWirdSetup,button,,٢٠ آية,,,
+mushafView > mushafScroll > mushafWirdSetup,button,,٥٠ آية,,,
+mushafView > mushafScroll > mushafWirdSetup,button,,صفحة واحدة,,,One page
+mushafView > mushafScroll > mushafWirdSetup,small,,وجه واحد من المصحف,,,One page of the Mushaf
+mushafView > mushafScroll > mushafWirdSetup,button,,ربع حزب,,,Quarter hizb
+mushafView > mushafScroll > mushafWirdSetup,small,,وجهان ونصف,,,Two and a half pages
+mushafView > mushafScroll > mushafWirdSetup,button,,حزب واحد,,,One hizb
+mushafView > mushafScroll > mushafWirdSetup,small,,١٠ أوجه,,,
+mushafView > mushafScroll > mushafWirdSetup,button,,جزء واحد,,,One juz
+mushafView > mushafScroll > mushafWirdSetup,small,,٢٠ وجهًا,,,
+mushafView > mushafScroll > mushafWirdSetup,button,wirdMoreBtn,,عايز مقدار تاني؟ حدّد وردك بنفسك بالآيات أو الأوجه أو الأرباع أو الأحزاب أو الأجزاء,,"Want a different amount? Set your own by ayahs, pages, quarters, hizbs or juz"
+mushafView > mushafScroll > mushafWirdSetup,b,,عايز مقدار تاني؟,,,Want a different amount?
+mushafView > mushafScroll > mushafWirdSetup,small,wirdMoreSub,حدّد وردك بنفسك، على قد مقدرتك,,,"Set your own, at your own pace"
+mushafView > mushafScroll > mushafWirdSetup,span,,‹,,,
+mushafView > mushafScroll > mushafWirdSetup,p,,غيّر أي قائمة والباقي هيتظبط معاها. الجزء = حزبان = ٨ أرباع = ٢٠ وجهًا، والحزب = ٤ أرباع = ١٠ أوجه، والربع = وجهان ونصف.,,,Change any list and the rest will follow. 1 juz = 2 hizbs = 8 quarters = 20 pages. 1 hizb = 4 quarters = 10 pages. 1 quarter = 2.5 pages.
+mushafView > mushafScroll > mushafWirdSetup,div,,,تحديد مقدار الورد اليومي بنفسك,,Set your own daily amount
+mushafView > mushafScroll > mushafWirdSetup,label,,بالآيات,,,By ayahs
+mushafView > mushafScroll > mushafWirdSetup,small,,عدد الآيات كل يوم,,,Ayahs per day
+mushafView > mushafScroll > mushafWirdSetup,select,wirdSelAyah,,عدد آيات الورد اليومي,,Number of ayahs in the daily portion
+mushafView > mushafScroll > mushafWirdSetup,label,,بالأوجه,,,By pages
+mushafView > mushafScroll > mushafWirdSetup,small,,الوجه صفحة واحدة من المصحف,,,One page of the Mushaf
+mushafView > mushafScroll > mushafWirdSetup,select,wirdSelPage,,عدد أوجه الورد اليومي,,Number of pages in the daily portion
+mushafView > mushafScroll > mushafWirdSetup,label,,بالأرباع,,,By quarters
+mushafView > mushafScroll > mushafWirdSetup,small,,الربع وجهان ونصف,,,A quarter is two and a half pages
+mushafView > mushafScroll > mushafWirdSetup,select,wirdSelRub,,عدد أرباع الورد اليومي,,Number of quarters in the daily portion
+mushafView > mushafScroll > mushafWirdSetup,label,,بالأحزاب,,,By hizbs
+mushafView > mushafScroll > mushafWirdSetup,small,,الحزب ١٠ أوجه,,,A hizb is 10 pages
+mushafView > mushafScroll > mushafWirdSetup,select,wirdSelHizb,,عدد أحزاب الورد اليومي,,Number of hizbs in the daily portion
+mushafView > mushafScroll > mushafWirdSetup,label,,بالأجزاء,,,By juz
+mushafView > mushafScroll > mushafWirdSetup,small,,الجزء ٢٠ وجهًا,,,A juz is 20 pages
+mushafView > mushafScroll > mushafWirdSetup,select,wirdSelJuz,,عدد أجزاء الورد اليومي,,Number of juz in the daily portion
+mushafView > mushafScroll > mushafWirdSetup,button,wirdSaveBtn,حفظ,حفظ: اعتماد مقدار الورد الجديد,,Save
+mushafView > mushafScroll > mushafWirdSetup,button,wirdCancelBtn,إلغاء,إلغاء: ترك التعديل والرجوع من غير تغيير الورد,,Cancel
+mushafView > mushafScroll > mushafFadl,button,fadlBackBtn,→ رجوع,رجوع لفهرس المصحف,,← Back
+mushafView > mushafScroll > mushafFadl,span,,١,,,
+mushafView > mushafScroll > mushafFadl,span,,الحديث الأول,,,First hadith
+mushafView > mushafScroll > mushafFadl,p,,عن عثمان بن عفان رضي الله عنه عن رسول الله صلى الله عليه وسلم قال: «خيركم من تعلم القرآن وعلمه».,,,
+mushafView > mushafScroll > mushafFadl,p,,رواه البخاري (٥٠٢٧),,,
+mushafView > mushafScroll > mushafFadl,a,,المرجع,مرجع الحديث الأول في الدرر السنية، يفتح في نافذة جديدة,,Reference
+mushafView > mushafScroll > mushafFadl,a,,السند,سند الحديث الأول كاملًا في الدرر السنية، يفتح في نافذة جديدة,,Chain
+mushafView > mushafScroll > mushafFadl,span,,٢,,,
+mushafView > mushafScroll > mushafFadl,span,,الحديث الثاني,,,Second hadith
+mushafView > mushafScroll > mushafFadl,p,,عن أبي أمامة الباهلي رضي الله عنه قال: سمعت رسول الله صلى الله عليه وسلم يقول: «اقرؤوا القرآن، فإنه يأتي يوم القيامة شفيعًا لأصحابه، اقرؤوا الزهراوين: البقرة وسورة آل عمران، فإنهما تأتيان يوم القيامة كأنهما غمامتان، أو كأنهما غيايتان، أو كأنهما فرقان من طير صواف، تحاجان عن أصحابهما، اقرؤوا سورة البقرة، فإن أخذها بركة، وتركها حسرة، ولا تستطيعها البطلة».,,,
+mushafView > mushafScroll > mushafFadl,p,,رواه مسلم (٨٠٤),,,
+mushafView > mushafScroll > mushafFadl,a,,المرجع,مرجع الحديث الثاني في الدرر السنية، يفتح في نافذة جديدة,,Reference
+mushafView > mushafScroll > mushafFadl,a,,السند,سند الحديث الثاني كاملًا في الدرر السنية، يفتح في نافذة جديدة,,Chain
+mushafView > mushafScroll > mushafFadl,span,,٣,,,
+mushafView > mushafScroll > mushafFadl,span,,الحديث الثالث,,,Third hadith
+mushafView > mushafScroll > mushafFadl,p,,عن عبد الله بن مسعود رضي الله عنه قال: قال رسول الله صلى الله عليه وسلم: «من قرأ حرفًا من كتاب الله فله به حسنة، والحسنة بعشر أمثالها، لا أقول الم حرف، ولكن ألف حرف ولام حرف وميم حرف».,,,
+mushafView > mushafScroll > mushafFadl,p,,رواه الترمذي (٢٩١٠) وقال: حسن صحيح,,,
+mushafView > mushafScroll > mushafFadl,a,,المرجع,مرجع الحديث الثالث في الدرر السنية، يفتح في نافذة جديدة,,Reference
+mushafView > mushafScroll > mushafFadl,a,,السند,سند الحديث الثالث كاملًا في الدرر السنية، يفتح في نافذة جديدة,,Chain
+mushafView > mushafScroll > mushafFadl,span,,٤,,,
+mushafView > mushafScroll > mushafFadl,span,,الحديث الرابع,,,Fourth hadith
+mushafView > mushafScroll > mushafFadl,p,,عن عائشة رضي الله عنها قالت: قال رسول الله صلى الله عليه وسلم: «الماهر بالقرآن مع السفرة الكرام البررة، والذي يقرأ القرآن ويتتعتع فيه، وهو عليه شاق، له أجران».,,,
+mushafView > mushafScroll > mushafFadl,p,,متفق عليه، البخاري (٤٩٣٧) ومسلم (٧٩٨) واللفظ لمسلم,,,
+mushafView > mushafScroll > mushafFadl,a,,المرجع,مرجع الحديث الرابع في الدرر السنية، يفتح في نافذة جديدة,,Reference
+mushafView > mushafScroll > mushafFadl,a,,السند,سند الحديث الرابع كاملًا في الدرر السنية، يفتح في نافذة جديدة,,Chain
+mushafView > mushafScroll > mushafFadl,span,,٥,,,
+mushafView > mushafScroll > mushafFadl,span,,الحديث الخامس,,,Fifth hadith
+mushafView > mushafScroll > mushafFadl,p,,عن عبد الله بن عمرو رضي الله عنهما قال: قال رسول الله صلى الله عليه وسلم: «يقال لصاحب القرآن: اقرأ، وارتق، ورتل كما كنت ترتل في الدنيا، فإن منزلك عند آخر آية تقرؤها».,,,
+mushafView > mushafScroll > mushafFadl,p,,رواه أبو داود (١٤٦٤) والترمذي (٢٩١٤) وقال: حسن صحيح,,,
+mushafView > mushafScroll > mushafFadl,a,,المرجع,مرجع الحديث الخامس في الدرر السنية، يفتح في نافذة جديدة,,Reference
+mushafView > mushafScroll > mushafFadl,a,,السند,سند الحديث الخامس كاملًا في الدرر السنية، يفتح في نافذة جديدة,,Chain
+mushafView > mushafScroll > mushafFadl,span,,٦,,,
+mushafView > mushafScroll > mushafFadl,span,,الحديث السادس,,,Sixth hadith
+mushafView > mushafScroll > mushafFadl,p,,عن أبي موسى الأشعري رضي الله عنه قال: قال رسول الله صلى الله عليه وسلم: «مثل المؤمن الذي يقرأ القرآن كمثل الأترجة، ريحها طيب وطعمها طيب، ومثل المؤمن الذي لا يقرأ القرآن كمثل التمرة، لا ريح لها وطعمها حلو، ومثل المنافق الذي يقرأ القرآن مثل الريحانة، ريحها طيب وطعمها مر، ومثل المنافق الذي لا يقرأ القرآن كمثل الحنظلة، ليس لها ريح وطعمها مر».,,,
+mushafView > mushafScroll > mushafFadl,p,,متفق عليه، البخاري (٥٤٢٧) ومسلم (٧٩٧),,,
+mushafView > mushafScroll > mushafFadl,a,,المرجع,مرجع الحديث السادس في الدرر السنية، يفتح في نافذة جديدة,,Reference
+mushafView > mushafScroll > mushafFadl,a,,السند,سند الحديث السادس كاملًا في الدرر السنية، يفتح في نافذة جديدة,,Chain
+mushafView > mushafScroll > mushafFadl,span,,٧,,,
+mushafView > mushafScroll > mushafFadl,span,,الحديث السابع,,,Seventh hadith
+mushafView > mushafScroll > mushafFadl,p,,عن عبد الله بن عمر رضي الله عنهما عن النبي صلى الله عليه وسلم قال: «لا حسد إلا في اثنتين: رجل آتاه الله القرآن، فهو يقوم به آناء الليل وآناء النهار، ورجل آتاه الله مالًا، فهو ينفقه آناء الليل وآناء النهار».,,,
+mushafView > mushafScroll > mushafFadl,p,,متفق عليه، البخاري (٥٠٢٥) ومسلم (٨١٥) واللفظ لمسلم,,,
+mushafView > mushafScroll > mushafFadl,a,,المرجع,مرجع الحديث السابع في الدرر السنية، يفتح في نافذة جديدة,,Reference
+mushafView > mushafScroll > mushafFadl,a,,السند,سند الحديث السابع كاملًا في الدرر السنية، يفتح في نافذة جديدة,,Chain
+mushafView > mushafScroll > mushafHuffaz,button,huffazBackBtn,→ رجوع,رجوع لفهرس المصحف,,← Back
+mushafView > mushafScroll > mushafHuffaz,p,,برامج ختمة مراجعة لمن حفظ القرآن ويريد أن يثبّت حفظه ولا ينساه. اختر البرنامج الذي يناسب وقتك وقوة حفظك، وابدأه، وهنحسب لك مراجعة كل يوم ونتابع تقدمك يومًا بيوم.,,,"Revision plans for those who memorized the Quran and want to keep it firm. Choose the plan that fits your time and strength, and we will work out each day's review and follow your progress."
+mushafView > mushafScroll > mushafHuffazDetail,button,huffazDetailBackBtn,→ رجوع,رجوع لبرامج مراجعة الحُفّاظ,,← Back
+mushafView,div,,,أدوات حجم خط المصحف وإضاءة الصفحة,,Quran text size and page brightness
+mushafView,div,,,حجم خط المصحف,,Quran text size
+mushafView > mushafFontDown,button,mushafFontDown,أ−,تصغير خط المصحف,,A−
+mushafView > mushafFontFit,button,mushafFontFit,ملاءمة الصفحة,ملاءمة الصفحة كلها للشاشة,,Fit page
+mushafView > mushafFontUp,button,mushafFontUp,أ+,تكبير خط المصحف,,A+
+mushafView,span,,إضاءة الصفحة,,,Page brightness
+mushafView,small,,داخل التطبيق,,,inside the app
+mushafView > mushafBrightSlider,input,mushafBrightSlider,,إضاءة صفحة المصحف داخل التطبيق: اسحب ناحية الشمس الكبيرة للتفتيح وناحية الشمس الصغيرة للتعتيم,,Quran page brightness inside the app: drag toward the large sun to brighten and the small sun to dim
+mushafView > mushafBrightVal,button,mushafBrightVal,١٠٠٪,إعادة إضاءة الصفحة للطبيعية,,Reset page brightness
+mushafView > mushafSearchOverlay,div,mushafSearchOverlay,,بحث في المصحف,,Search the Quran
+mushafView > mushafSearchOverlay > mushafSearchInput,input,mushafSearchInput,,ابحث عن أي سورة بالاسم أو الرقم أو الآية,ابحث عن أي سورة بالاسم أو الرقم أو الآية,"Search for a surah by name, number or ayah"
+mushafView > mushafSearchOverlay > mushafSearchClose,button,mushafSearchClose,✕,إغلاق البحث والرجوع لصفحتك,,Close search and return to your page
+mushafView > mushafSearchOverlay > mushafSearchScroll,p,mushafSearchHint,اكتب اسم سورة أو رقمها أو أي كلمة من آية، واضغط على النتيجة تروح لصفحتها على طول.,,,
+mushafView > mushafSearchOverlay > mushafSearchScroll,p,mushafSearchEmpty,ما لقيناش سورة أو آية بالبحث ده. جرّب كلمة تانية أو اسم سورة أو رقمها.,,,"No surah or ayah found. Try another word, or a surah name or number."
+mushafView > bookmarkSheetWrap,div,,,علاماتك المرجعية,,Your bookmarks
+mushafView > bookmarkSheetWrap,h3,,علاماتك المرجعية,,,Your bookmarks
+mushafView > bookmarkSheetWrap > bookmarkSheetClose,button,bookmarkSheetClose,✕,إغلاق العلامات المرجعية,,Close bookmarks
+prayerView,div,prayerView,,مواقيت الصلاة,,Prayer times
+prayerView > qiblaBackBtn,button,qiblaBackBtn,→ رجوع,رجوع لمواقيت الصلاة,,← Back
+prayerView > qiblaBtn,button,qiblaBtn,,اتجاه القبلة: بوصلة الكعبة,,Qibla direction: Kaaba compass
+prayerView,h2,,مواقيت الصلاة,,,Prayer times
+prayerView > prayerLoading,p,,بنجيب مواقيت الصلاة حسب موقعك…,,,Getting prayer times for your location…
+prayerView > prayerError,p,,ما قدرناش نجيب المواقيت دلوقتي. اتأكد من النت وحاول تاني.,,,"We couldn't get the prayer times. Choose your city, or allow location and try again."
+prayerView > prayerError > prayerRetryBtn,button,prayerRetryBtn,حاول تاني,,,Try again
+prayerView > prayerListWrap,summary,,طريقة الحساب ووقت العصر,,,Calculation method and Asr time
+prayerView > prayerListWrap,label,,طريقة الحساب,,,Calculation method
+prayerView > prayerListWrap > prayerMethodSel,option,,تلقائي حسب البلد,,,Automatic by country
+prayerView > prayerListWrap > prayerMethodSel,option,,جامعة العلوم الإسلامية بكراتشي,,,"University of Islamic Sciences, Karachi"
+prayerView > prayerListWrap > prayerMethodSel,option,,الجمعية الإسلامية لأمريكا الشمالية,,,ISNA (North America)
+prayerView > prayerListWrap > prayerMethodSel,option,,رابطة العالم الإسلامي,,,Muslim World League
+prayerView > prayerListWrap > prayerMethodSel,option,,أم القرى,,,Umm al-Qura
+prayerView > prayerListWrap > prayerMethodSel,option,,الهيئة المصرية للمساحة,,,Egyptian General Authority of Survey
+prayerView > prayerListWrap > prayerMethodSel,option,,معهد الجيوفيزياء بجامعة طهران,,,"Institute of Geophysics, Tehran"
+prayerView > prayerListWrap > prayerMethodSel,option,,الكويت,,,Kuwait
+prayerView > prayerListWrap > prayerMethodSel,option,,قطر,,,Qatar
+prayerView > prayerListWrap > prayerMethodSel,option,,سنغافورة,,,Singapore
+prayerView > prayerListWrap > prayerMethodSel,option,,اتحاد المنظمات الإسلامية بفرنسا,,,UOIF (France)
+prayerView > prayerListWrap > prayerMethodSel,option,,رئاسة الشؤون الدينية التركية,,,Diyanet (Türkiye)
+prayerView > prayerListWrap > prayerMethodSel,option,,الإدارة الدينية لمسلمي روسيا,,,Muslims of Russia
+prayerView > prayerListWrap > prayerMethodSel,option,,لجنة رؤية الهلال (Moonsighting),,,Moonsighting Committee
+prayerView > prayerListWrap > prayerMethodSel,option,,دبي,,,Dubai
+prayerView > prayerListWrap > prayerMethodSel,option,,جاكيم ماليزيا,,,JAKIM (Malaysia)
+prayerView > prayerListWrap > prayerMethodSel,option,,تونس,,,Tunisia
+prayerView > prayerListWrap > prayerMethodSel,option,,الجزائر,,,Algeria
+prayerView > prayerListWrap > prayerMethodSel,option,,وزارة الشؤون الدينية الإندونيسية,,,KEMENAG (Indonesia)
+prayerView > prayerListWrap > prayerMethodSel,option,,وزارة الأوقاف المغربية,,,"Ministry of Habous, Morocco"
+prayerView > prayerListWrap > prayerMethodSel,option,,الجالية الإسلامية في لشبونة,,,Islamic Community of Lisbon
+prayerView > prayerListWrap > prayerMethodSel,option,,وزارة الأوقاف الأردنية,,,"Ministry of Awqaf, Jordan"
+prayerView > prayerListWrap,label,,وقت العصر,,,Asr time
+prayerView > prayerListWrap > prayerAsrSel,option,,الجمهور (مالكي وشافعي وحنبلي),,,"Majority (Maliki, Shafi'i, Hanbali)"
+prayerView > prayerListWrap > prayerAsrSel,option,,الحنفي,,,Hanafi
+prayerView > prayerListWrap,small,,المواقيت محسوبة فلكيًا، ولو مسجدك أو الجهة الرسمية في بلدك أعلنوا وقت مختلف فالمرجع إعلانهم.,,,"Times are calculated astronomically. If your mosque or local authority announces a different time, follow theirs."
+prayerView > prayerManualBtn,button,prayerManualBtn,اختر مدينتك يدويًا,,,Choose your city
+prayerView > prayerLocateBtn,button,prayerLocateBtn,حدّد موقعي,,,Use my location
+prayerView > prayerCityPanel > prayerCitySearch,input,prayerCitySearch,,ابحث عن مدينتك,ابحث عن مدينتك…,Search for your city
+prayerView > prayerCityPanel > prayerCityClear,button,prayerCityClear,✕,مسح البحث وإغلاق اختيار المدينة,,Clear search and close city selection
+prayerView > qiblaPanel,h3,,اتجاه القبلة,,,Qibla direction
+prayerView > qiblaPanel > qiblaDial,div,qiblaDial,,بوصلة اتجاه القبلة,,Qibla compass
+adhkarView,div,adhkarView,,الأذكار,,Adhkar
+adhkarView > adhkarScroll > adhkarEntry,h2,,الأذكار,,,Adhkar
+adhkarView > adhkarScroll > adhkarEntry,button,adhkarFadlBtn,,فضل الذكر,,Virtue of dhikr
+adhkarView > adhkarScroll > adhkarEntry,span,,فضل الذكر,,,Virtue of dhikr
+adhkarView > adhkarScroll > adhkarEntry,span,,آيات وأحاديث في فضل الذكر,,,Verses and hadiths on the virtue of dhikr
+adhkarView > adhkarScroll > adhkarEntry,span,,‹,,,
+adhkarView > adhkarScroll > adhkarEntry,button,adhkarStartBtn,,أذكار الصباح والمساء: فتح الأذكار من حيث وقفت,,Morning and evening adhkar: continue where you stopped
+adhkarView > adhkarScroll > adhkarEntry,span,,أذكار الصباح والمساء,,,Morning and evening
+adhkarView > adhkarScroll > adhkarEntry,span,adhkarPeriodSub,التحصينات القرآنية والتحصينات النبوية,,,Quranic and Prophetic protection
+adhkarView > adhkarScroll > adhkarEntry,span,,‹,,,
+adhkarView > adhkarScroll > adhkarEntry,button,adhkarAfterBtn,,أذكار بعد الصلاة,,After prayer
+adhkarView > adhkarScroll > adhkarEntry,span,,أذكار بعد الصلاة,,,After prayer
+adhkarView > adhkarScroll > adhkarEntry,span,,أذكار بعد الصلوات الخمس,,,Adhkar after the five daily prayers
+adhkarView > adhkarScroll > adhkarEntry,span,,‹,,,
+adhkarView > adhkarScroll > adhkarEntry,button,adhkarDayBtn,,أذكار اليوم والليلة من الاستيقاظ إلى النوم: دخول المنزل والخروج منه ودخول المسجد والخروج منه وغيرها,,"Day and night adhkar from waking to sleep: entering and leaving home, the mosque and more"
+adhkarView > adhkarScroll > adhkarEntry,span,,أذكار اليوم والليلة,,,Day and night
+adhkarView > adhkarScroll > adhkarEntry,span,,من الاستيقاظ إلى النوم,,,From waking up to sleep
+adhkarView > adhkarScroll > adhkarEntry,span,,‹,,,
+adhkarView > adhkarScroll > daynightList,button,daynightBackBtn,→ رجوع,رجوع للأذكار,,← Back
+adhkarView > adhkarScroll > daynightList,h2,,أذكار اليوم والليلة,,,Day and night
+adhkarView > adhkarScroll > daynightList,p,,اختر المناسبة لتظهر لك أذكارها,,,Choose an occasion to see its adhkar
+adhkarView > adhkarScroll > daynightList,button,adhkarSleepBtn,,أذكار النوم,,Before sleep
+adhkarView > adhkarScroll > daynightList,span,,أذكار النوم,,,Before sleep
+adhkarView > adhkarScroll > daynightList,span,,‹,,,
+adhkarView > adhkarScroll > daynightList,button,adhkarWakeBtn,,أذكار الاستيقاظ,,On waking up
+adhkarView > adhkarScroll > daynightList,span,,أذكار الاستيقاظ,,,On waking up
+adhkarView > adhkarScroll > daynightList,span,,‹,,,
+adhkarView > adhkarScroll > adhkarFadl,button,adhkarFadlBackBtn,→ رجوع,رجوع للأذكار,,← Back
+adhkarView > adhkarScroll > adhkarFadl,h2,adhkarFadlHeading,فضل الذكر,,,Virtue of dhikr
+adhkarView > adhkarScroll > adhkarFadl,h3,,من القرآن الكريم,,,From the Holy Quran
+adhkarView > adhkarScroll > adhkarFadl,span,,١,,,
+adhkarView > adhkarScroll > adhkarFadl,span,,الآية الأولى,,,First verse
+adhkarView > adhkarScroll > adhkarFadl,p,,﴿وَاذْكُر رَّبَّكَ فِي نَفْسِكَ تَضَرُّعًا وَخِيفَةً وَدُونَ الْجَهْرِ مِنَ الْقَوْلِ بِالْغُدُوِّ وَالْآصَالِ وَلَا تَكُن مِّنَ الْغَافِلِينَ﴾,,,
+adhkarView > adhkarScroll > adhkarFadl,p,,[الأعراف: ٢٠٥],,,
+adhkarView > adhkarScroll > adhkarFadl,span,,٢,,,
+adhkarView > adhkarScroll > adhkarFadl,span,,الآية الثانية,,,Second verse
+adhkarView > adhkarScroll > adhkarFadl,p,,﴿فَاصْبِرْ عَلَىٰ مَا يَقُولُونَ وَسَبِّحْ بِحَمْدِ رَبِّكَ قَبْلَ طُلُوعِ الشَّمْسِ وَقَبْلَ الْغُرُوبِ﴾,,,
+adhkarView > adhkarScroll > adhkarFadl,p,,[ق: ٣٩],,,
+adhkarView > adhkarScroll > adhkarFadl,span,,٣,,,
+adhkarView > adhkarScroll > adhkarFadl,span,,الآية الثالثة,,,Third verse
+adhkarView > adhkarScroll > adhkarFadl,p,,﴿وَمِنَ اللَّيْلِ فَسَبِّحْهُ وَأَدْبَارَ السُّجُودِ﴾,,,
+adhkarView > adhkarScroll > adhkarFadl,p,,[ق: ٤٠],,,
+adhkarView > adhkarScroll > adhkarFadl,span,,٤,,,
+adhkarView > adhkarScroll > adhkarFadl,span,,الآية الرابعة,,,Fourth verse
+adhkarView > adhkarScroll > adhkarFadl,p,,﴿فَاصْبِرْ عَلَىٰ مَا يَقُولُونَ وَسَبِّحْ بِحَمْدِ رَبِّكَ قَبْلَ طُلُوعِ الشَّمْسِ وَقَبْلَ غُرُوبِهَا ۖ وَمِنْ آنَاءِ اللَّيْلِ فَسَبِّحْ وَأَطْرَافَ النَّهَارِ لَعَلَّكَ تَرْضَىٰ﴾,,,
+adhkarView > adhkarScroll > adhkarFadl,p,,[طه: ١٣٠],,,
+adhkarView > adhkarScroll > adhkarFadl,span,,٥,,,
+adhkarView > adhkarScroll > adhkarFadl,span,,الآية الخامسة,,,Fifth verse
+adhkarView > adhkarScroll > adhkarFadl,p,,﴿فَسُبْحَانَ اللَّهِ حِينَ تُمْسُونَ وَحِينَ تُصْبِحُونَ﴾,,,
+adhkarView > adhkarScroll > adhkarFadl,p,,[الروم: ١٧],,,
+adhkarView > adhkarScroll > adhkarFadl,span,,٦,,,
+adhkarView > adhkarScroll > adhkarFadl,span,,الآية السادسة,,,Sixth verse
+adhkarView > adhkarScroll > adhkarFadl,p,,﴿يَا أَيُّهَا الَّذِينَ آمَنُوا اذْكُرُوا اللَّهَ ذِكْرًا كَثِيرًا﴾ [الأحزاب: ٤١] ﴿وَسَبِّحُوهُ بُكْرَةً وَأَصِيلًا﴾ [الأحزاب: ٤٢],,,
+adhkarView > adhkarScroll > adhkarFadl,h3,,من السنة النبوية,,,From the Prophetic Sunnah
+adhkarView > adhkarScroll > adhkarFadl,span,,١,,,
+adhkarView > adhkarScroll > adhkarFadl,span,,الحديث الأول,,,First hadith
+adhkarView > adhkarScroll > adhkarFadl,p,,عن أنس بن مالك رضي الله عنه قال: قال رسول الله صلى الله عليه وسلم: «لأن أقعد مع قوم يذكرون الله تعالى من صلاة الغداة حتى تطلع الشمس أحب إلي من أن أعتق أربعة من ولد إسماعيل، ولأن أقعد مع قوم يذكرون الله من صلاة العصر إلى أن تغرب الشمس أحب إلي من أن أعتق أربعة».,,,
+adhkarView > adhkarScroll > adhkarFadl,p,,رواه أبو داود (٣٦٦٧) وحسنه الألباني,,,
+adhkarView > adhkarScroll > adhkarFadl,a,,المرجع,مرجع الحديث الأول في الدرر السنية، يفتح في نافذة جديدة,,Reference
+adhkarView > adhkarScroll > adhkarFadl,a,,السند,سند الحديث الأول كاملًا في الدرر السنية، يفتح في نافذة جديدة,,Chain
+adhkarView > adhkarScroll > adhkarFadl,span,,٢,,,
+adhkarView > adhkarScroll > adhkarFadl,span,,الحديث الثاني,,,Second hadith
+adhkarView > adhkarScroll > adhkarFadl,p,,عن أبي هريرة رضي الله عنه قال: قال رسول الله صلى الله عليه وسلم: «من قال حين يصبح وحين يمسي: سبحان الله وبحمده، مائة مرة، لم يأت أحد يوم القيامة بأفضل مما جاء به، إلا أحد قال مثل ما قال أو زاد عليه».,,,
+adhkarView > adhkarScroll > adhkarFadl,p,,رواه مسلم (٢٦٩٢),,,
+adhkarView > adhkarScroll > adhkarFadl,a,,المرجع,مرجع الحديث الثاني في الدرر السنية، يفتح في نافذة جديدة,,Reference
+adhkarView > adhkarScroll > adhkarFadl,a,,السند,سند الحديث الثاني كاملًا في الدرر السنية، يفتح في نافذة جديدة,,Chain
+adhkarView > adhkarScroll > adhkarFadl,span,,٣,,,
+adhkarView > adhkarScroll > adhkarFadl,span,,الحديث الثالث,,,Third hadith
+adhkarView > adhkarScroll > adhkarFadl,p,,عن أبي هريرة رضي الله عنه قال: قال رسول الله صلى الله عليه وسلم: «كلمتان خفيفتان على اللسان، ثقيلتان في الميزان، حبيبتان إلى الرحمن: سبحان الله وبحمده، سبحان الله العظيم».,,,
+adhkarView > adhkarScroll > adhkarFadl,p,,متفق عليه، البخاري (٦٤٠٦) ومسلم (٢٦٩٤),,,
+adhkarView > adhkarScroll > adhkarFadl,a,,المرجع,مرجع الحديث الثالث في الدرر السنية، يفتح في نافذة جديدة,,Reference
+adhkarView > adhkarScroll > adhkarFadl,a,,السند,سند الحديث الثالث كاملًا في الدرر السنية، يفتح في نافذة جديدة,,Chain
+adhkarView > adhkarScroll > adhkarFadl,span,,٤,,,
+adhkarView > adhkarScroll > adhkarFadl,span,,الحديث الرابع,,,Fourth hadith
+adhkarView > adhkarScroll > adhkarFadl,p,,عن أبي هريرة رضي الله عنه قال: قال النبي صلى الله عليه وسلم: «يقول الله تعالى: أنا عند ظن عبدي بي، وأنا معه إذا ذكرني، فإن ذكرني في نفسه ذكرته في نفسي، وإن ذكرني في ملإ ذكرته في ملإ خير منهم، وإن تقرب إلي بشبر تقربت إليه ذراعًا، وإن تقرب إلي ذراعًا تقربت إليه باعًا، وإن أتاني يمشي أتيته هرولة».,,,
+adhkarView > adhkarScroll > adhkarFadl,p,,متفق عليه، البخاري (٧٤٠٥) ومسلم (٢٦٧٥),,,
+adhkarView > adhkarScroll > adhkarFadl,a,,المرجع,مرجع الحديث الرابع في الدرر السنية، يفتح في نافذة جديدة,,Reference
+adhkarView > adhkarScroll > adhkarFadl,a,,السند,سند الحديث الرابع كاملًا في الدرر السنية، يفتح في نافذة جديدة,,Chain
+installNotice,b,,ثبّت «تِلاد» على شاشتك الرئيسية,,,Install Tilad on your home screen
+installNotice > installNoticeSub,small,installNoticeSub,افتحه بضغطة واحدة كل صباح ومساء، زي أي تطبيق.,,,"Open it with one tap every morning and evening, like any app."
+installNotice > installNoticeBtn,button,installNoticeBtn,ثبّت الآن,,,Install now
+installNotice > installNoticeClose,button,installNoticeClose,✕,إخفاء تنبيه التثبيت,,Hide install notice
+updateBar,span,,فيه نسخة أحدث جاهزة,,,A newer version is ready
+updateBar > updateNow,button,updateNow,حدّث الآن,,,Update now
+updateBar > updateLater,button,updateLater,✕,لاحقًا,,Later
+drawer,aside,drawer,,القائمة الجانبية: الإعدادات والأدوات,,Side menu: settings and tools
+drawer,span,,تِلاد,,,Tilad
+drawer > drawerClose,button,drawerClose,✕,إغلاق القائمة,,Close menu
+drawer > drawerBody > viewHome,button,drawerHomeBtn,,الرئيسية: شاشة البداية,,Home: start screen
+drawer > drawerBody > viewHome,span,,الرئيسية,,,Home
+drawer > drawerBody > viewHome,small,,شاشة البداية: المصحف والأذكار ومواقيت الصلاة,,,"Start screen: Quran, adhkar and prayer times"
+drawer > drawerBody > viewHome,span,,‹,,,
+drawer > drawerBody > viewHome,button,drawerMushafBtn,,المصحف: اضغط لعرض بنوده,,Quran: tap to show its items
+drawer > drawerBody > viewHome,span,,المصحف,,,Quran
+drawer > drawerBody > viewHome,small,,السور وعلامة مكانك,,,Surahs and your bookmarks
+drawer > drawerBody > viewHome,span,,‹,,,
+drawer > drawerBody > viewHome,div,drawerMushafSub,,بنود المصحف,,Quran items
+drawer > drawerBody > viewHome,button,,,فتح المصحف,,Open the Quran
+drawer > drawerBody > viewHome,span,,فتح المصحف,,,Open the Quran
+drawer > drawerBody > viewHome,span,,‹,,,
+drawer > drawerBody > viewHome,button,,,الورد اليومي: تحديد وردك,,Daily portion: set your portion
+drawer > drawerBody > viewHome,span,,الورد اليومي,,,Daily portion
+drawer > drawerBody > viewHome,span,,‹,,,
+drawer > drawerBody > viewHome,div,,,علاماتك المرجعية,,Your bookmarks
+drawer > drawerBody > viewHome,span,,علاماتك المرجعية,,,Your bookmarks
+drawer > drawerBody > viewHome,button,,,الفهرس: بالسور وبالأجزاء,,Index: by surah and by juz
+drawer > drawerBody > viewHome,span,,الفهرس,,,Index
+drawer > drawerBody > viewHome,span,,‹,,,
+drawer > drawerBody > viewHome,button,,,مراجعة الحُفّاظ: برامج ختمة مراجعة لحُفّاظ كتاب الله,,Hifz review: revision plans for those who memorized the Quran
+drawer > drawerBody > viewHome,span,,مراجعة الحُفّاظ,,,Hifz review
+drawer > drawerBody > viewHome,span,,‹,,,
+drawer > drawerBody > viewHome,button,historyBtn,,الأوراد السابقة: سجل أورادك وختماتك,,Past portions: your record of portions and khatmas
+drawer > drawerBody > viewHome,span,,الأوراد السابقة,,,Past portions
+drawer > drawerBody > viewHome,small,historyEntrySub,سجل أورادك وختماتك,,,Your record of portions and khatmas
+drawer > drawerBody > viewHome,span,,‹,,,
+drawer > drawerBody > viewHome,button,,,فضل قراءة القرآن,,Virtue of reciting the Quran
+drawer > drawerBody > viewHome,span,,فضل قراءة القرآن,,,Virtue of reciting the Quran
+drawer > drawerBody > viewHome,span,,‹,,,
+drawer > drawerBody > viewHome,button,drawerAdhkarBtn,,الأذكار: فضل الذكر وأذكار الصباح والمساء والنوم والاستيقاظ وبعد الصلاة واليوم والليلة,,"Adhkar: virtues, morning and evening, sleep, waking, after prayer, day and night"
+drawer > drawerBody > viewHome,span,,الأذكار,,,Adhkar
+drawer > drawerBody > viewHome,small,,الصباح والمساء والنوم والاستيقاظ وبعد الصلاة واليوم والليلة,,,"Morning, evening, sleep, waking, after prayer, day and night"
+drawer > drawerBody > viewHome,span,,‹,,,
+drawer > drawerBody > viewHome,button,drawerPrayerBtn,,مواقيت الصلاة: مواقيت اليوم حسب موقعك,,Prayer times: today's times for your location
+drawer > drawerBody > viewHome,span,,مواقيت الصلاة,,,Prayer times
+drawer > drawerBody > viewHome,small,,مواقيت اليوم حسب موقعك,,,Today's times for your location
+drawer > drawerBody > viewHome,span,,‹,,,
+drawer > drawerBody > viewHome,span,,الإعدادات والتذكيرات,,,Settings and reminders
+drawer > drawerBody > viewHome,small,,الوضع الداكن والاهتزاز والإشعارات ومواعيد التذكير,,,"Dark mode, vibration, notifications and reminder times"
+drawer > drawerBody > viewHome,span,,‹,,,
+drawer > drawerBody > viewHome,span,,المساعدة والتثبيت,,,Help and install
+drawer > drawerBody > viewHome,small,,حطّ «تِلاد» على شاشتك الرئيسية زي تطبيق,,,Put Tilad on your home screen like an app
+drawer > drawerBody > viewHome,span,,‹,,,
+drawer > drawerBody > viewHome,b,,حجم الخط,,,Text size
+drawer > drawerBody > viewHome,div,,,حجم خط الأذكار,,Adhkar text size
+drawer > drawerBody > viewHome,button,fontDown,أ−,تصغير الخط,,A−
+drawer > drawerBody > viewHome,button,fontReset,أ,إعادة حجم الخط للافتراضي,,A
+drawer > drawerBody > viewHome,button,fontUp,أ+,تكبير الخط,,A+
+drawer > drawerBody > viewIndex,button,,→ رجوع للقائمة,,,← Back to menu
+drawer > drawerBody > viewIndex,h3,indexTitle,فهرس التحصينات القرآنية,,,
+drawer > drawerBody > viewIndex,button,restartBtn,البدء من جديد,,,Start over
+drawer > drawerBody > viewIndex,span,,١,,,
+drawer > drawerBody > viewIndex,span,,سورة الفاتحة,,,
+drawer > drawerBody > viewIndex,span,,تمّت,,,Done
+drawer > drawerBody > viewIndex,span,,٢,,,
+drawer > drawerBody > viewIndex,span,,سورة البقرة,,,
+drawer > drawerBody > viewIndex,span,,تمّت,,,Done
+drawer > drawerBody > viewIndex,span,,٣,,,
+drawer > drawerBody > viewIndex,span,,سورة البقرة,,,
+drawer > drawerBody > viewIndex,span,,تمّت,,,Done
+drawer > drawerBody > viewIndex,span,,٤,,,
+drawer > drawerBody > viewIndex,span,,سورة البقرة — آية الكرسي وما بعدها,,,
+drawer > drawerBody > viewIndex,span,,تمّت,,,Done
+drawer > drawerBody > viewIndex,span,,٥,,,
+drawer > drawerBody > viewIndex,span,,سورة البقرة — خواتيمها,,,
+drawer > drawerBody > viewIndex,span,,تمّت,,,Done
+drawer > drawerBody > viewIndex,span,,٦,,,
+drawer > drawerBody > viewIndex,span,,سورة آل عمران,,,
+drawer > drawerBody > viewIndex,span,,تمّت,,,Done
+drawer > drawerBody > viewIndex,span,,٧,,,
+drawer > drawerBody > viewIndex,span,,سورة الأعراف,,,
+drawer > drawerBody > viewIndex,span,,تمّت,,,Done
+drawer > drawerBody > viewIndex,span,,٨,,,
+drawer > drawerBody > viewIndex,span,,سورة المؤمنون,,,
+drawer > drawerBody > viewIndex,span,,تمّت,,,Done
+drawer > drawerBody > viewIndex,span,,٩,,,
+drawer > drawerBody > viewIndex,span,,سورة الصافات,,,
+drawer > drawerBody > viewIndex,span,,تمّت,,,Done
+drawer > drawerBody > viewIndex,span,,١٠,,,
+drawer > drawerBody > viewIndex,span,,سورة غافر,,,
+drawer > drawerBody > viewIndex,span,,تمّت,,,Done
+drawer > drawerBody > viewIndex,span,,١١,,,
+drawer > drawerBody > viewIndex,span,,سورة الرحمن,,,
+drawer > drawerBody > viewIndex,span,,تمّت,,,Done
+drawer > drawerBody > viewIndex,span,,١٢,,,
+drawer > drawerBody > viewIndex,span,,سورة الحشر,,,
+drawer > drawerBody > viewIndex,span,,تمّت,,,Done
+drawer > drawerBody > viewIndex,span,,١٣,,,
+drawer > drawerBody > viewIndex,span,,سورة الجن,,,
+drawer > drawerBody > viewIndex,span,,تمّت,,,Done
+drawer > drawerBody > viewIndex,span,,١٤,,,
+drawer > drawerBody > viewIndex,span,,سورة الإخلاص,,,
+drawer > drawerBody > viewIndex,span,,تمّت,,,Done
+drawer > drawerBody > viewIndex,span,,١٥,,,
+drawer > drawerBody > viewIndex,span,,سورة الفلق,,,
+drawer > drawerBody > viewIndex,span,,تمّت,,,Done
+drawer > drawerBody > viewIndex,span,,١٦,,,
+drawer > drawerBody > viewIndex,span,,سورة الناس,,,
+drawer > drawerBody > viewIndex,span,,تمّت,,,Done
+drawer > drawerBody > viewSettings,button,,→ رجوع للقائمة,,,← Back to menu
+drawer > drawerBody > viewSettings,h3,,الإعدادات والتذكيرات,,,Settings and reminders
+drawer > drawerBody > viewSettings,b,,اللغة · Language,,,Language · اللغة
+drawer > drawerBody > viewSettings,button,,English,English,,
+drawer > drawerBody > viewSettings,b,,الوضع الداكن,,,Dark mode
+drawer > drawerBody > viewSettings,button,themeToggle,,التبديل بين الوضع الفاتح والداكن,,Switch between light and dark mode
+drawer > drawerBody > viewSettings,b,,الاهتزاز,,,Vibration
+drawer > drawerBody > viewSettings,button,vibrateToggle,,تشغيل أو إيقاف الاهتزاز عند إتمام العدّاد,,Turn vibration on or off when a counter completes
+drawer > drawerBody > viewSettings,b,,إشعارات التطبيق,,,App notifications
+drawer > drawerBody > viewSettings,small,notifStatus,غير مفعّلة,,,Off
+drawer > drawerBody > viewSettings,button,notifEnableBtn,فعّل الإشعارات,,,Turn on notifications
+drawer > drawerBody > viewSettings,b,,تذكير أذكار الصباح,,,Morning adhkar reminder
+drawer > drawerBody > viewSettings,input,morningTime,,معاد تذكير أذكار الصباح,,Morning reminder time
+drawer > drawerBody > viewSettings,button,morningToggle,,تشغيل أو إيقاف تذكير أذكار الصباح,,Turn the morning reminder on or off
+drawer > drawerBody > viewSettings,b,,تذكير أذكار المساء,,,Evening adhkar reminder
+drawer > drawerBody > viewSettings,input,eveningTime,,معاد تذكير أذكار المساء,,Evening reminder time
+drawer > drawerBody > viewSettings,button,eveningToggle,,تشغيل أو إيقاف تذكير أذكار المساء,,Turn the evening reminder on or off
+drawer > drawerBody > viewSettings,b,,منبهات الورد اليومي,,,Daily portion alarms
+drawer > drawerBody > viewSettings,button,wirdAlarmAdd,إضافة منبه,إضافة منبه ورد يومي جديد,,Add alarm
+drawer > drawerBody > viewSettings,span,,+,,,
+drawer > drawerBody > viewSettings,div,wirdAlarmsList,,منبهات الورد اليومي,,Daily portion alarms
+drawer > drawerBody > viewSettings,span,,منبه ١,,,
+drawer > drawerBody > viewSettings,input,,,معاد منبه ١ للورد اليومي,,
+drawer > drawerBody > viewSettings,button,,,تشغيل أو إيقاف منبه ١ للورد اليومي,,
+drawer > drawerBody > viewSettings,button,,,حذف منبه ١ للورد اليومي,,
+drawer > drawerBody > viewSettings,span,,الصوت,,,Sound
+drawer > drawerBody > viewSettings,select,,,صوت منبه ١ للورد اليومي,,
+drawer > drawerBody > viewSettings,option,,رنين هادئ,,,Soft chime
+drawer > drawerBody > viewSettings,option,,جرس لطيف,,,Gentle bell
+drawer > drawerBody > viewSettings,option,,نغمة الفجر,,,Dawn tone
+drawer > drawerBody > viewSettings,option,,نغمة خفيفة,,,Light tone
+drawer > drawerBody > viewSettings,button,,جرّب الصوت,تجربة صوت منبه ١ للورد اليومي,,Test sound
+drawer > drawerBody > viewSettings,b,,إشعارات الصلاة,,,Prayer notifications
+drawer > drawerBody > viewSettings,button,prayerToggle,,تشغيل أو إيقاف إشعارات الصلاة,,Turn prayer notifications on or off
+drawer > drawerBody > viewSettings,b,,صوت الأذان,,,Adhan sound
+drawer > drawerBody > viewSettings,button,adhanTestBtn,جرّب الصوت,,,Test sound
+drawer > drawerBody > viewSettings,button,adhanToggle,,تشغيل أو إيقاف صوت الأذان مع إشعار الصلاة,,Turn the adhan sound with prayer notifications on or off
+drawer > drawerBody > viewSettings,b,,تذكير ذكر كل ربع ساعة,,,Periodic dhikr reminder
+drawer > drawerBody > viewSettings,select,dhikrMins,,فترة إشعار الذكر,,Dhikr notification interval
+drawer > drawerBody > viewSettings,option,,كل ٥ دقائق,,,Every 5 minutes
+drawer > drawerBody > viewSettings,option,,كل ١٥ دقيقة,,,Every 15 minutes
+drawer > drawerBody > viewSettings,option,,كل ٣٠ دقيقة,,,Every 30 minutes
+drawer > drawerBody > viewSettings,option,,كل ساعة,,,Every hour
+drawer > drawerBody > viewSettings,button,dhikrToggle,,تشغيل أو إيقاف إشعار الذكر الدوري,,Turn the periodic dhikr notification on or off
+drawer > drawerBody > viewSettings,b,,تذكير لطيف عند الغياب,,,Gentle reminder when away
+drawer > drawerBody > viewSettings,select,gentleHours,,فترة التذكير اللطيف عند الغياب,,Gentle reminder interval
+drawer > drawerBody > viewSettings,option,,بعد ١٢ ساعة,,,After 12 hours
+drawer > drawerBody > viewSettings,option,,بعد يوم,,,After one day
+drawer > drawerBody > viewSettings,option,,بعد يومين,,,After two days
+drawer > drawerBody > viewSettings,button,gentleToggle,,تشغيل أو إيقاف التذكير اللطيف عند الغياب,,Turn the gentle reminder on or off
+drawer > drawerBody > viewSettings,b,,حجم خط تلقائي,,,Automatic text size
+drawer > drawerBody > viewSettings,button,autoFontToggle,,تشغيل أو إيقاف حجم الخط التلقائي حسب طول الذكر,,Turn automatic text size by dhikr length on or off
+drawer > drawerBody > viewSettings,b,,من غير نت,,,Offline
+drawer > drawerBody > viewSettings,small,offlineStatus,جاهز — الأذكار والمصحف على جهازك ✓,,,Ready. Adhkar and Quran are on your device ✓
+drawer > drawerBody > viewSettings,button,offlineDownloadBtn,نزّل الكل,,,Download all
+drawer > drawerBody > viewSettings,b,,نسخة احتياطية,,,Backup
+drawer > drawerBody > viewSettings,small,,علاماتك وأورادك وإعداداتك في ملف تحتفظ بيه,,,"Your bookmarks, portions and settings in a file you keep"
+drawer > drawerBody > viewSettings,button,backupSave,احفظ نسخة,,,Save backup
+drawer > drawerBody > viewSettings,button,backupLoad,استرجع,,,Restore
+drawer > drawerBody > viewSettings,b,,إصدار التطبيق,,,App version
+drawer > drawerBody > viewSettings,small,appVersion,2026.12.30.2,,,
+drawer > drawerBody > viewSettings,button,updateCheck,دوّر على تحديث,,,Check for updates
+drawer > drawerBody > viewSettings,b,,فيه مشكلة؟,,,Something wrong?
+drawer > drawerBody > viewSettings,small,,تقرير تقني من غير أي بيانات شخصية,,,A technical report without personal data
+drawer > drawerBody > viewSettings,button,reportBtn,انسخ التقرير,,,Copy report
+drawer > drawerBody > viewSettings,summary,,الخصوصية والمصادر,,,Privacy and sources
+drawer > drawerBody > viewSettings,p,,موقعك وعلاماتك وأورادك وإعداداتك محفوظة على جهازك بس. التطبيق من غير حساب ولا إعلانات ولا تتبّع، ومواقيت الصلاة والقبلة بتتحسب على جهازك.,,,"Your location, bookmarks, portions and settings stay on your device only. No account, no ads, no tracking. Prayer times and qibla are calculated on your device."
+drawer > drawerBody > viewSettings,p,,استضافة الموقع (GitHub) بتسجّل عنوان الإنترنت بتاع الزوار زي أي موقع.,,,"The site host (GitHub) logs visitors' IP addresses, like any website."
+drawer > drawerBody > viewSettings,li,,نص المصحف: و عن طريق,,,
+drawer > drawerBody > viewSettings,bdi,,Quran Academy,,,
+drawer > drawerBody > viewSettings,a,,Tanzil Project,,,
+drawer > drawerBody > viewSettings,a,,AlQuran Cloud,,,
+drawer > drawerBody > viewSettings,li,,حساب المواقيت:,,,Prayer time calculation:
+drawer > drawerBody > viewSettings,a,,adhan-js,,,
+drawer > drawerBody > viewSettings,bdi,,(MIT),,,
+drawer > drawerBody > viewSettings,li,,المدن:,,,Cities:
+drawer > drawerBody > viewSettings,a,,GeoNames,,,
+drawer > drawerBody > viewSettings,bdi,,(CC BY 4.0),,,
+drawer > drawerBody > viewSettings,li,,الخطوط:,,,Fonts:
+drawer > drawerBody > viewSettings,bdi,,Amiri Quran · Aref Ruqaa · IBM Plex Sans Arabic (OFL),,,
+drawer > drawerBody > viewSettings,a,,نصوص التراخيص كاملة,,,Full licence texts
+drawer > drawerBody > viewSettings,b,,سلسلة أيامك,,,Your days
+drawer > drawerBody > viewSettings,small,streakSettingsText,لسه ما بدأتش,,,Not started yet
+drawer > drawerBody > viewSettings,button,,شارك الرابط,,,Share the link
+drawer > drawerBody > viewHistory,button,historyBackBtn,→ رجوع للقائمة,رجوع للقائمة,,← Back to menu
+drawer > drawerBody > viewHistory,h3,,الأوراد السابقة,,,Past portions
+drawer > drawerBody > viewHistory,p,,سجلّك بيتملى لوحده: كل ورد يومي تتمّه، وكل يوم مراجعة حُفّاظ تسجّله، وكل ختمة تخلّصها، هتلاقيها هنا بتاريخها، وقرأت فيها منين لفين.,,,"Your record fills itself: every portion you complete, every hifz review day and every khatma appears here with its date and where you read from and to."
+drawer > drawerBody > viewHelp,button,,→ رجوع للقائمة,,,← Back to menu
+drawer > drawerBody > viewHelp,h2,,حطّ «تِلاد» على شاشتك الرئيسية زي تطبيق,,,Put Tilad on your home screen like an app
+drawer > drawerBody > viewHelp,p,installHint,افتح الرابط في المتصفح، وبعدين ثبّتها على الشاشة الرئيسية عشان تفتحها بضغطة واحدة كل صباح ومساء.,,,"Open the link in your browser, then install it on your home screen to open it with one tap every morning and evening."
+drawer > drawerBody > viewHelp,button,,ثبّت التطبيق على شاشتك الرئيسية,,,Install the app on your home screen
+drawer > drawerBody > viewHelp,button,installStepsBtn,ورّيني الخطوات,,,Show me the steps
+drawer > drawerBody > viewHelp,button,installClose,✕,إخفاء بطاقة التثبيت,,Hide install card
+drawer > drawerBody > viewHelp,h2,,المساعدة والتثبيت,,,Help and install
+drawer > drawerBody > viewHelp,summary,,تثبيت التطبيق على Android,,,Install on Android
+drawer > drawerBody > viewHelp,li,,افتح الرابط في متصفح كروم نفسه، مش من جوه واتساب.,,,"Open the link in Chrome itself, not inside WhatsApp."
+drawer > drawerBody > viewHelp,li,,اضغط النقط الثلاث ⋮ اللي جنب شريط العنوان أعلى الشاشة.,,,Tap the three dots ⋮ next to the address bar at the top.
+drawer > drawerBody > viewHelp,li,,دوّر على أو — كروم غيّر اسم الخيار، فمش هتلاقي «إضافة إلى الشاشة الرئيسية» بالاسم القديم إلا في الإصدارات القديمة.,,,
+drawer > drawerBody > viewHelp,b,,«تثبيت وإنشاء اختصار»,,,"""Install and create shortcut"""
+drawer > drawerBody > viewHelp,b,,«تثبيت التطبيق»,,,"""Install app"""
+drawer > drawerBody > viewHelp,li,,هتلاقي الاسم المقترح ظاهر لوحده ، فاختار «تثبيت» أو «إنشاء اختصار»، وبعدين «إضافة» على طول من غير ما تعدّل الاسم. ولو ظهرت لك نافذة تانية بعدها، اختار «إضافة تلقائيًا» وما تقفلهاش، عشان الأيقونة تنزل فعلًا.,,,
+drawer > drawerBody > viewHelp,b,,«تِلاد»,,,"""Tilad"""
+drawer > drawerBody > viewHelp,summary,,تثبيت التطبيق على iPhone,,,Install on iPhone
+drawer > drawerBody > viewHelp,li,,افتح الرابط في سفاري، أو في كروم لو إصدار الآيفون عندك حديث.,,,"Open the link in Safari, or in Chrome on a recent iOS version."
+drawer > drawerBody > viewHelp,li,,الخيار هنا مش في قائمة النقط، هو في (مربع وسهم لفوق): في سفاري أسفل الشاشة، وفي كروم جنب شريط العنوان.,,,
+drawer > drawerBody > viewHelp,b,,زر المشاركة,,,Share button
+drawer > drawerBody > viewHelp,li,,انزل في قائمة المشاركة لتحت لحد ما تلاقي ، واضغطها، هتلاقي الاسم المقترح ظاهر لوحده ، فاضغط «إضافة» على طول من غير ما تعدّله. ولو ظهر مفتاح «فتح كتطبيق ويب» خلّيه شغّال.,,,
+drawer > drawerBody > viewHelp,b,,«إضافة إلى الشاشة الرئيسية»,,,"""Add to Home Screen"""
+drawer > drawerBody > viewHelp,b,,«تِلاد»,,,"""Tilad"""
+drawer > drawerBody > viewHelp,li,,لو الخيار مش ظاهر في كروم على الآيفون، حدّث كروم من متجر التطبيقات، أو افتح الرابط في سفاري واعمل نفس الخطوات.,,,"If the option is missing in Chrome on iPhone, update Chrome, or open the link in Safari and follow the same steps."
+drawer > drawerBody > viewHelp,summary,,المساعدة والإرشادات العامة,,,Help and general guidance
+drawer > drawerBody > viewHelp,p,,لو فتحت الرابط من جوه واتساب ولسه حاسس إنه مفتوح جواه، اضغط الزرار ده الأول عشان يفتح في المتصفح، وبعدين كمّل الخطوات اللي تحت. خيار الإضافة مش بيظهر جوه واتساب ولا جوه أي تطبيق تاني.,,,"If you opened the link inside WhatsApp and it still seems to be open there, tap this button first to open it in the browser, then follow the steps below. The install option does not appear inside WhatsApp or other apps."
+drawer > drawerBody > viewHelp,button,installEscapeBtn,افتح في المتصفح,,,Open in browser
+drawer > drawerBody > viewHelp,button,,ثبّت التطبيق على شاشتك الرئيسية,,,Install the app on your home screen
+drawer > drawerBody > viewHelp,h4,,الأيقونة اللي على شاشتك بتفتح صفحة تانية مش التطبيق؟,,,The icon on your screen opens a different page?
+drawer > drawerBody > viewHelp,p,,الأيقونة القديمة اتحفظت وقت إضافتها على الصفحة اللي كنت فاتحها وقتها، والموبايل ما بيحدّثهاش لوحده. عشان الضغطة تفتح «تِلاد» على طول:,,,"The old icon was saved on the page you had open at the time, and the phone does not update it by itself. To make it open Tilad directly:"
+drawer > drawerBody > viewHelp,li,,امسح الأيقونة القديمة من شاشتك الرئيسية (ضغطة مطوّلة عليها، وبعدين «إزالة» أو «حذف»).,,,"Delete the old icon from your home screen (long press, then ""Remove"" or ""Delete"")."
+drawer > drawerBody > viewHelp,li,,افتح رابط التطبيق في المتصفح نفسه (سفاري على آيفون، وكروم على أندرويد) واستنى الشاشة الرئيسية تحمّل على الآخر.,,,"Open the app link in the browser itself (Safari on iPhone, Chrome on Android) and wait for the home screen to load fully."
+drawer > drawerBody > viewHelp,li,,ضيفها للشاشة الرئيسية من جديد بنفس خطوات جهازك اللي تحت، هتلاقي الاسم المقترح ظاهر لوحده ، فاضغط «إضافة» على طول من غير ما تعدّله، واتأكد إن مفتاح «فتح كتطبيق ويب» شغّال لو ظهر.,,,
+drawer > drawerBody > viewHelp,b,,«تِلاد»,,,"""Tilad"""
+drawer > drawerBody > viewHelp,li,,الأيقونة الجديدة هتفتح على الشاشة الرئيسية للتطبيق بملء الشاشة، ومنها تختار الأذكار أو المصحف.,,,"The new icon opens the app's home screen in full screen, where you choose adhkar or the Quran."
+drawer > drawerBody > viewHelp,h4,,ضفتها قبل كده وعايز الأيقونة الجديدة «تِلاد»؟,,,Added it before and want the new Tilad icon?
+drawer > drawerBody > viewHelp,p,,أنظمة الموبايل ما بتحدّثش أيقونة الشاشة الرئيسية لوحدها، فالأيقونة القديمة هتفضل زي ما هي لحد ما تشيلها وتضيفها من جديد:,,,"Phones do not refresh home screen icons by themselves, so the old icon stays until you remove it and add it again:"
+drawer > drawerBody > viewHelp,li,,اضغط مطوّلًا على الأيقونة القديمة على شاشتك الرئيسية، واختار أو (ده بيشيل الأيقونة بس، ومش بيأثر على الصفحة ولا على الرابط).,,,
+drawer > drawerBody > viewHelp,b,,«إزالة»,,,"""Remove"""
+drawer > drawerBody > viewHelp,b,,«حذف»,,,"""Delete"""
+drawer > drawerBody > viewHelp,li,,افتح رابط الأذكار في المتصفح، وضيفه للشاشة الرئيسية من جديد بنفس خطوات جهازك اللي تحت.,,,Open the link in your browser and add it to the home screen again with the steps for your device.
+drawer > drawerBody > viewHelp,li,,هتظهر عندك الأيقونة الجديدة: قوس محراب فاتح على خلفية داكنة، وجواه مدخل طوبي.,,,You will see the new icon: a light mihrab arch on a dark background with a brick-red doorway.
+drawer > drawerBody > viewHelp,h4,,لو الخيار مش ظاهر خالص,,,If the option doesn't appear at all
+drawer > drawerBody > viewHelp,li,,اتأكد إنك فاتح الرابط في المتصفح نفسه، مش في المتصفح الداخلي بتاع واتساب أو أي تطبيق تاني.,,,"Make sure the link is open in the browser itself, not the built-in browser of WhatsApp or another app."
+drawer > drawerBody > viewHelp,li,,اتأكد إنك مش فاتح في وضع التصفح الخاص / الخفي.,,,Make sure you are not in private or incognito mode.
+drawer > drawerBody > viewHelp,li,,بص على شاشتك الرئيسية وصفحاتها التانية: لو الأيقونة موجودة أصلًا، المتصفح بيخفي خيار التثبيت.,,,"Check your other home screen pages: if the icon is already there, the browser hides the install option."
+drawer > drawerBody > viewHelp,li,,حدّث المتصفح لآخر إصدار، واستنى الصفحة تحمّل على الآخر وبعدين افتح القائمة تاني.,,,"Update your browser, wait for the page to load fully, then open the menu again."
+drawer > drawerBody > viewHelp,p,,بعدها هتلاقي أيقونة «تِلاد» على شاشتك، وتفتح على طول زي أي تطبيق. ونفس الرابط تقدر تبعته لأي حد عشان يستفيد منه ويضيفه عنده بنفس الطريقة.,,,The Tilad icon will then be on your screen and open like any app. You can send the same link to anyone.
+drawer > drawerBody > viewHelp,footer,,الأذكار ذات الصيغتين تظهر بصياغة الصباح أو المساء تلقائيًا حسب ساعة جهازك. كل ذكر في شاشة لوحده: في أذكار الصباح والمساء اضغط «تمت قراءتها» أو أكمل العدّاد الدائري، وهتنتقل تلقائيًا للذكر اللي بعده، ومن القرآنية للنبوية على طول. وباقي الأقسام تتنقّل فيها بـ«التالي» و«السابق»، وأذكار اليوم والليلة مناسبات تختار منها المناسبة فيظهر دعاؤها. موضع قراءتك بيتحفظ تلقائيًا وترجع له عند إعادة الفتح، وتقدر ترجع بـ«السابق» أو تبدأ من جديد في أي وقت. وتقدر كمان تسحب بإصبعك على بطاقة الذكر: يمينًا للذكر التالي، ويسارًا للذكر السابق.,,,
+drawer > drawerBody > viewHelp,span,,تِلاد,,,Tilad
+installSheet > installSheetTitle,h2,installSheetTitle,ثبّت «تِلاد» على شاشتك الرئيسية,,,Install Tilad on your home screen
+installSheet > installSheetClose,button,installSheetClose,✕,إغلاق خطوات التثبيت,,Close install steps
+installSheet > installStepsIOS,b,,اضغط زر المشاركة,,,Tap the Share button
+installSheet > installStepsIOS,small,,المربع اللي طالع منه سهم لفوق — أسفل الشاشة في سفاري، أو جنب شريط العنوان.,,,"The square with an up arrow: at the bottom of Safari, or next to the address bar."
+installSheet > installStepsIOS,b,,اختر «إضافة إلى الشاشة الرئيسية»,,,"Choose ""Add to Home Screen"""
+installSheet > installStepsIOS,small,,انزل في قائمة المشاركة لتحت لحد ما تلاقيها، واضغطها.,,,"Scroll down the share menu until you find it, then tap it."
+installSheet > installStepsIOS,b,,اضغط «إضافة»,,,"Tap ""Add"""
+installSheet > installStepsIOS,small,,هتلاقي أيقونة «تِلاد» على شاشتك الرئيسية، وتفتح بضغطة واحدة زي أي تطبيق.,,,"The Tilad icon will be on your home screen and open with one tap, like any app."
+installSheet > installStepsAndroid,b,,اضغط النقط الثلاث ⋮,,,Tap the three dots ⋮
+installSheet > installStepsAndroid,small,,اللي جنب شريط العنوان أعلى الشاشة في كروم.,,,Next to the address bar at the top of Chrome.
+installSheet > installStepsAndroid,b,,اختر «تثبيت التطبيق»,,,"Choose ""Install app"""
+installSheet > installStepsAndroid,small,,أو «تثبيت وإنشاء اختصار» — كروم غيّر اسم الخيار في الإصدارات الجديدة.,,,"Or ""Install and create shortcut"", as newer versions of Chrome call it."
+installSheet > installStepsAndroid,b,,اضغط «تثبيت»,,,"Tap ""Install"""
+installSheet > installStepsAndroid,small,,الأيقونة هتنزل على شاشتك الرئيسية وتفتح «تِلاد» على طول.,,,The icon will be added to your home screen and open Tilad directly.
+installSheet > installStepsDesktop,b,,اضغط أيقونة التثبيت في شريط العنوان,,,Click the install icon in the address bar
+installSheet > installStepsDesktop,small,,أو افتح قائمة المتصفح ⋮ ودوّر على خيار التثبيت.,,,Or open the browser menu ⋮ and look for the install option.
+installSheet > installStepsDesktop,b,,اختر «تثبيت تِلاد»,,,"Choose ""Install Tilad"""
+installSheet > installStepsDesktop,small,,هيظهر لك تأكيد التثبيت من المتصفح نفسه.,,,The browser will ask you to confirm.
+installSheet > installStepsDesktop,b,,أكّد «تثبيت»,,,"Confirm ""Install"""
+installSheet > installStepsDesktop,small,,«تِلاد» هيبقى تطبيق على جهازك يفتح في نافذته الخاصة.,,,Tilad becomes an app on your device that opens in its own window.
+installSheet > installStepsInApp,b,,افتح الرابط في المتصفح الأول,,,Open the link in your browser first
+installSheet > installStepsInApp,small,,خيار التثبيت مش بيظهر جوه واتساب ولا جوه أي تطبيق تاني.,,,The install option does not appear inside WhatsApp or other apps.
+installSheet > installStepsInApp,b,,اضغط «ثبّت التطبيق على شاشتك الرئيسية»,,,"Tap ""Install the app on your device"""
+installSheet > installStepsInApp,small,,هتلاقيه في القائمة الجانبية جوه «المساعدة والتثبيت».,,,You will find it on the home screen of the app.
+installSheet > installStepsInApp,b,,أكّد التثبيت أو «إضافة»,,,"Confirm the install or ""Add"""
+installSheet > installStepsInApp,small,,والأيقونة هتنزل على شاشتك الرئيسية على طول.,,,The icon will be added to your home screen.
+installSheet > installSheetDone,button,installSheetDone,تمام، فهمت,,,"OK, got it"
+notifSheet > notifSheetTitle,h2,notifSheetTitle,فعّل إشعارات «تِلاد»,,,Turn on Tilad notifications
+notifSheet > notifSheetClose,button,notifSheetClose,✕,إغلاق طلب الإشعارات,,Close notification request
+notifSheet > notifRowMorning,b,,تذكير أذكار الصباح,,,Morning adhkar reminder
+notifSheet > notifRowMorning > notifMorningWhen,small,notifMorningWhen,كل يوم ٦:٠٠ ص,,,
+notifSheet > notifRowMorning > notifMorningState,span,notifMorningState,مفتوح ✓,,,On ✓
+notifSheet > notifRowEvening,b,,تذكير أذكار المساء,,,Evening adhkar reminder
+notifSheet > notifRowEvening > notifEveningWhen,small,notifEveningWhen,كل يوم ٦:٠٠ م,,,
+notifSheet > notifRowEvening > notifEveningState,span,notifEveningState,مفتوح ✓,,,On ✓
+notifSheet > notifRowPrayer,b,,إشعارات الصلاة والأذان,,,Prayer notifications and adhan
+notifSheet > notifRowPrayer > notifPrayerWhen,small,notifPrayerWhen,عند كل صلاة، حسب مواقيت مدينتك,,,"At every prayer, by your city's times"
+notifSheet > notifRowPrayer > notifPrayerState,span,notifPrayerState,مفتوح ✓,,,On ✓
+notifSheet > notifRowDhikr,b,,ذكر كل ربع ساعة,,,Periodic dhikr
+notifSheet > notifRowDhikr > notifDhikrWhen,small,notifDhikrWhen,ذكر مختلف كل مرة، بالتناوب,,,A different dhikr each time
+notifSheet > notifRowDhikr > notifDhikrState,span,notifDhikrState,مفتوح ✓,,,On ✓
+notifSheet > notifSheetPrimary,button,notifSheetPrimary,السماح بالإشعارات,,,Allow notifications
+notifSheet > notifSheetNote,p,notifSheetNote,لو ضغطت «لاحقًا» مش هنزعجك تاني، وتقدر تفعّلها في أي وقت من القائمة ← الإعدادات والتذكيرات ← «فعّل الإشعارات».,,,"If you tap ""Later"" we won't ask again. You can turn them on any time from Menu → Settings and reminders."
+notifSheet > notifSheetLater,button,notifSheetLater,لاحقًا,,,Later
+toast,div,toast,اتحمّل كله ✓ التطبيق يشتغل من غير نت,,,All downloaded ✓ The app works offline
+nameSheet > nameClose,button,nameClose,→ رجوع,,,← Back
+nameSheet > nameSheetTitle,h2,nameSheetTitle,تِلاد,,,Tilad
+nameSheet,p,,ما صحبك قديمًا، وبقي عزيزًا عليك,,,"What has long been with you, and remained dear"
+nameSheet,h3,,معنى الاسم,,,Meaning of the name
+nameSheet,p,,التِّلاد في العربية: المالُ القديم النفيس، الذي نشأ عندك أو ورثتَه عن آبائك، فطال مُقامه معك حتى صار جزءًا منك. وضدُّه الطارف، وهو ما استحدثتَه قريبًا.,,,"In Arabic, ""tilad"" is old, precious wealth: what grew up with you or came to you from your forefathers, and stayed so long that it became part of you. Its opposite is ""tarif"", what you acquired recently."
+nameSheet,h3,,من أين جاء؟,,,Where does it come from?
+nameSheet,p,,قال عبد الله بن مسعود رضي الله عنه في سور بني إسرائيل والكهف ومريم:,,,"Abdullah ibn Mas'ud, may Allah be pleased with him, said about the surahs Bani Isra'il, Al-Kahf and Maryam:"
+nameSheet,p,,«إِنَّهُنَّ مِنَ الْعِتَاقِ الْأُوَلِ، وَهُنَّ مِنْ تِلَادِي»,,,
+nameSheet,p,,رواه البخاري (٤٧٠٨),,,Narrated by al-Bukhari (4708)
+nameSheet,p,,أي: من أوّل ما تعلّمتُ من القرآن. لم يعُدَّ تِلادَه ذهبًا ولا أرضًا، بل سورًا سكنت قلبه منذ البدايات، ولم تفارقه.,,,"That is: among the first of the Quran I learned. He did not count gold or land as his tilad, but surahs that settled in his heart from the beginning and never left it."
+nameSheet,h3,,وإن أبعدتك الأيام؟,,,And if the days took you away?
+nameSheet,p,,في كلٍّ منّا خيرٌ قديمٌ أصيل، وعهدٌ بالطاعة والمداومة. وقد تأخذنا الأيام فنفتُر أو نبتعد، غير أنّ البُعد طارفٌ عابر، والخيرَ تِلادٌ باقٍ. فإذا رجعتَ بعد انقطاع، فلستَ تبدأ من جديد، بل تعود إلى تِلادك.,,,"In each of us there is an old, genuine good, and a promise of obedience and constancy. The days may slow us down or take us away, yet distance is a passing ""tarif"", and goodness is a lasting ""tilad"". When you return after a break, you are not starting over; you are coming back to your tilad."
+nameSheet,h3,,وما تِلادُك أنت؟,,,And what is your tilad?
+nameSheet,p,,لهذا وُجد هذا التطبيق: أن يكون القرآن والذكر تِلادَك. صُحبةٌ تبدأ بآية، وتنمو بالمداومة، حتى تصير أقدم ما تملك وأغلاه.,,,"This is why the app exists: for the Quran and dhikr to be your tilad. A companionship that begins with one ayah and grows with constancy, until it is the oldest and dearest thing you own."
+nameSheet,dt,,المحراب,,,The mihrab
+nameSheet,dd,,موضعُ سكينةٍ تعود إليه كلَّ يوم.,,,A place of calm to return to every day.
+nameSheet,dt,,الخط,,,The script
+nameSheet,dd,,حرفٌ عربيٌّ أصيل، يحمل روح الاسم.,,,An authentic Arabic letter that carries the spirit of the name.
+nameSheet,dt,,الألوان,,,The colours
+nameSheet,dd,,دفءُ الورق العتيق، ولونُ الحبر.,,,The warmth of old paper and the colour of ink.
+nameSheet,p,,ما تُداوم عليه اليوم، هو تِلادُك غدًا.,,,What you keep up today is your tilad tomorrow.
+shareSheet > shareClose,button,shareClose,→ رجوع,,,← Back
+shareSheet > shareTitle,h2,shareTitle,مشاركة الدعاء,,,Share dua
+shareSheet > shareGo,button,shareGo,مشاركة,,,Share
+shareSheet > shareSave,button,shareSave,حفظ الصورة,,,Save image
+shareSheet > shareCopy,button,shareCopy,نسخ الصورة,,,Copy image
